@@ -1,0 +1,25 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.pub-cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Generated platform files
+**/Generated.xcconfig
+**/ephemeral/
+**/Pods/
+**/.symlinks/
+
+# Local secrets / environment files
+.env
+.env.*
+!.env.example
